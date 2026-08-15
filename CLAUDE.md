@@ -2,7 +2,6 @@
 
 TypeScript library template. Published as `@oliverlorenz/lib-kv-storage-adapter-github` to the GitHub npm registry.
 
-
 ## Commands
 
 ```bash
