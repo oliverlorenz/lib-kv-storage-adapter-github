@@ -49,9 +49,16 @@
     "url": "https://github.com/oliverlorenz/lib-kv-storage-adapter-github/issues"
   },
   "homepage": "https://github.com/oliverlorenz/lib-kv-storage-adapter-github#readme",
-  "description": "",
+  "description": "A Keyv storage adapter that persists key/value pairs as files in a GitHub repository, built on @oliverlorenz/lib-github.",
   "engines": {
     "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@octokit/request-error": "^6.1.8",
+    "@oliverlorenz/lib-github": "^1.0.0"
+  },
+  "peerDependencies": {
+    "keyv": "^5.6.0"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
@@ -72,6 +79,7 @@
     "eslint-plugin-no-only-tests": "^3.3.0",
     "globals": "^17.11.0",
     "husky": "^9.1.7",
+    "keyv": "^5.6.0",
     "knip": "^6.32.2",
     "markdown-link-check": "^3.15.0",
     "markdownlint-cli2": "^0.23.2",
