@@ -54,7 +54,7 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "@octokit/request-error": "^6.1.8",
+    "@octokit/request-error": "^7.1.2",
     "@oliverlorenz/lib-github": "^1.0.0"
   },
   "peerDependencies": {
